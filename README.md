@@ -57,3 +57,25 @@ divided by the current Appraised (or Offering) value of the art.
 Note: it will only reorder the art that is currently visible on the page.
 
 ![Example Sort by Deal](docs/masterworks-reorder.png)
+
+### Amazon Product Blocker
+
+[View Source](amazon-product-blocker.user.js) |
+[Install](https://raw.githubusercontent.com/duanemay/tampermonkey-scripts/main/amazon-product-blocker.user.js)
+
+This script lets you mark products you don't want as rejected, right from Amazon search
+results or a product page. Rejected products get a big X over them anywhere they show
+up again, so you don't waste time re-clicking into something you already ruled out.
+Organize rejections into categories (e.g. "desk") from a side panel, which also lets
+you restore individual products, clear everything rejected on the current page, or
+delete a whole category.
+
+### Amazon Cart Highlighter
+
+[View Source](amazon-cart-highlighter.user.js) |
+[Install](https://raw.githubusercontent.com/duanemay/tampermonkey-scripts/main/amazon-cart-highlighter.user.js)
+
+This script outlines products in yellow on Amazon search/browse pages when they're
+already sitting in your cart, so you can tell at a glance what you've already added
+without having to check the cart itself. Independent of Amazon Product Blocker above —
+enable either, both, or neither from Tampermonkey's own dashboard.
