@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name        Amazon CamelCamelCamel Chart
-// @version     1.0.0
+// @version     1.0.1
 // @namespace   duanemay/camelcamelcamel-price-chart
 // @description Embeds CamelCamelCamel price chart in Amazon
 // @author       Duane May
@@ -10,7 +10,7 @@
 // @include     https://smile.amazon.*/*
 // @grant       none
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=amazon.com
-// @require     https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js
+// @require     https://code.jquery.com/jquery-4.1.0.min.js#sha256=86346f3e414b3b52466453171abcdda46e9396c1c3ca3a783d07aa2d645c3339
 // ==/UserScript==
 
 var width = 500;
@@ -30,7 +30,7 @@ $(document).ready(function () {
 
     if (element) {
         var prot = window.location.protocol;
-        var asin = $.trim(element.attr("value"));
+        var asin = (element.attr("value") || "").trim();
 
         var camelCamelCamelElement = document.createElement("div");
         camelCamelCamelElement.id = "camelCamelCamelChart";
